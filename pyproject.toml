@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-reader-sdk"
+version = "1.0.0"
+description = "Email Reader SDK - 可复用的邮件读取组件"
+readme = "README.md"
+requires-python = ">=3.7"
+license = "MIT"
+authors = [
+    {name = "Email Reader Team"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+keywords = ["email", "imap", "sdk", "verification-code", "webhook"]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/email-reader-sdk"
+Documentation = "https://github.com/yourusername/email-reader-sdk#readme"
+Repository = "https://github.com/yourusername/email-reader-sdk"
+
+[tool.setuptools]
+packages = ["email_reader_pkg"]
+
+[tool.setuptools.package-data]
+email_reader_pkg = ["*.json"]
